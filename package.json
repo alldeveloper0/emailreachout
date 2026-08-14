@@ -1,0 +1,13 @@
+{
+  "name": "outreach-sender",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-at-a-time, spaced-out Resend outreach sender with content rotation and unsubscribe headers.",
+  "main": "send.js",
+  "scripts": {
+    "send": "node send.js"
+  },
+  "dependencies": {
+    "resend": "^4.0.0"
+  }
+}
